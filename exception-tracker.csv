@@ -1,0 +1,3 @@
+sample_id,days_elapsed,reason_evidence,exception,proposed_next_step,proposed_retest_evidence,status,context
+SYN-N04,34,Yes,Late notice,Investigate delay and evaluate automated deadline alerts,Newly sampled application and notice timestamps; alert configuration,Proposed - not implemented,Synthetic record
+SYN-N09,15,No,Reason documentation gap,Review reason-selection workflow and evaluate a validation checklist,"Decision evidence, matching reason documentation and validation records",Proposed - not implemented,Synthetic record
